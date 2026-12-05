@@ -3,11 +3,11 @@ export const JOURNEY_WIDTHS = [640, 1280];
 export const JOURNEY = {
   "an-hoi": {
     cover: {
-      id: "man04400",
+      id: "man04532",
       w: 2400,
-      h: 3600,
+      h: 1600,
       cap: "",
-      lqip: "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdACPgP9zmee8dnmc0NmAA4Y+mHENkc91wW4oxYBNCor0JiuxbmTvo8RcHLHXS3tyIlbzBtg1agySUZAGGileoaZqyuqf1JVnW3vVTGP1Qek9f5NqPi44fbfa/gAA=",
+      lqip: "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJbACw7Cg4ELrEAD2UofEyoVpDRLK5fDfi3BT9wu4xaSBaBbvYc6tXw4hUH/JPHMf7Hu50P4mSSAA",
     },
     photos: [
       {
@@ -23,13 +23,6 @@ export const JOURNEY = {
         h: 3464,
         cap: "Mâm quả đong đầy yêu thương",
         lqip: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC7MoACPh3FG6cx/hAQAM1lhWy8XGfNG0kTGa44duDbW4Yp3RP87efri7gn2dMWjHjLW61Z1EutdWDQO1qL917HtLJRBPMAqZ1EMKU6nFZ85jheInfuz7JjbbtNk3/QAA==",
-      },
-      {
-        id: "man03829",
-        w: 2400,
-        h: 1600,
-        cap: "Đèn hoa rực rỡ đón ngày vui",
-        lqip: "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJbACdAD0umdAgy4AAP74T84+csurV37afE7Hxuq8Q8NyYowia8OswvsDxOy38qNhuh17p8jXjEuTQLAAAA==",
       },
       {
         id: "man03922",
@@ -81,11 +74,11 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJZAC7AEO4mLyrwjAAP0Bh8BTIVD0x7yKSGCVFz7lCaPgwiye+hmsbFC3uKIj/iP82GU0Rf8+CKYAAAA=",
       },
       {
-        id: "man04175",
-        w: 2400,
-        h: 1600,
+        id: "man04166",
+        w: 5196,
+        h: 3464,
         cap: "Từng mâm lễ trao tay nhà gái",
-        lqip: "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJbACdACvDJJYgAD9vcb7hJBLRyj+XDcgUtdzgPsz8cvb4XpRR2NCrDj0jDf0NWEfx2Q3nHhaSu4yEzUhguQAAAA=",
+        lqip: "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbACdADM/Z95kAAA+4PlghK2C8/54IG73s/Hc4Q3v5tX1MBsVZ5DG2J2WNAuuSNfT0Q/HZFeL8CNGPb/rxx11QAAAA==",
       },
       {
         id: "man04249",
@@ -273,11 +266,11 @@ export const JOURNEY = {
   },
   "thanh-hon": {
     cover: {
-      id: "man06745",
+      id: "man06632",
       w: 2400,
-      h: 3600,
+      h: 1600,
       cap: "",
-      lqip: "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQDKAB8oH93ZZdMP4BpbNRAA/u/Xjn6QtwGVGyqXbQZ/ro9E1SakyGiqiNnEaumV633g3C/QzUInq+ubCv+7b3wb2CSqa6AAAA==",
+      lqip: "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJQBOgCGvh6TxpTQA/DmxWA+0ouaNWccNgEBMW4onIDqVFX+aYEw/SIoa3Zl+5hW+22IAAAA=",
     },
     photos: [
       {
@@ -333,7 +326,7 @@ export const JOURNEY = {
         id: "man06385",
         w: 2400,
         h: 1600,
-        cap: "Chú rể hồi hộp khi gặp cô dâu",
+        cap: "Alo, makeup xong chưa?",
         lqip: "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJYgCdAEDYaRzedXAAOJ/nnB/21t0tQMzTfzTRBK1suUp122HsnFDw/Q3siTg7lCiKYCVzyQzAAAA",
       },
       {
@@ -505,6 +498,13 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJYgCdADciKn6AADOOW/gvqpOwRAhO2FUX21UktZUi0e3l0vwaGOzRaGUwhaIyfXIUjVDCVMAAA==",
       },
       {
+        id: "man06812",
+        w: 3463,
+        h: 2309,
+        cap: "Tà váy trắng trên con phố quen",
+        lqip: "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBfnCG/C9CLXnAA/thZ2QU44M3VLGys+qk1ekWyJSMNKudfIC7Ks7yy6LP7OOBLuE3Ez4AAAA==",
+      },
+      {
         id: "man06817",
         w: 2309,
         h: 3464,
@@ -526,11 +526,25 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoQABgAPu1kqU2ppaQiMAgBMB2JbAAASQ9OOTZrf2GZ4gAA/jEvJLPRJOx4U3o4Xex4uAHHHDWXAyWk//Kkv83PuFwRwfF9W++aRw066b9XVEkRTLw6DEzKbP6tg057V7EpFqBsP+wR6YAAAAA=",
       },
       {
+        id: "man06839",
+        w: 3464,
+        h: 2309,
+        cap: "Bên những người thân yêu đến chung vui",
+        lqip: "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJbACsADG2uT6DMAA/XjadnCdKVThyeb9SdgIdSi4NgJYvtWadqb71OZfpOvVvJE5jxhlwQCQYz+7jroqm2yfAAA=",
+      },
+      {
         id: "man06856",
         w: 2400,
         h: 1600,
         cap: "Hội bạn thân không thể vắng mặt",
         lqip: "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJagAAe9myUg59IAA/k9sGsMTseu+80pKdx/DYdfQPp40/ISmr5kE4QC/XORy8g3Er3eky9gAWdWGfAavoUMQLhuIAAAA",
+      },
+      {
+        id: "man06872",
+        w: 2309,
+        h: 3464,
+        cap: "Cô dâu, chú rể rạng rỡ bên cậu cháu nhỏ",
+        lqip: "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoQABgALrV2u12jqampiYC0SyAFp0Id6Qu9P+ir23QgAMgeQAD+1RfbtRKwt7QFAFbxdq+ZdtUNRkLY+OWokPWgBuxCRkGp92q+5y4/B5d370oIZFeBk+C2wGVVTDuTJoL2jeW+KL51WwAA",
       },
       {
         id: "man06880",
@@ -575,6 +589,27 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJbACdAD1GkeKPL598AD+7uT3kzGdxSl9QAsDCL6tDlR3w3Elu2cpXdJToxYIKRwwOke5rf/6mzOYhDSxRPamZfMJeAAA",
       },
       {
+        id: "man07002",
+        w: 3464,
+        h: 2309,
+        cap: "Hai họ cùng đứng bên đôi trẻ",
+        lqip: "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJbACdAC6g/Q5KQAA/vEZkw2YYFX9qR39qVrbYG1r9hzEJiWpOFCmg44LWnFuBbeVRZeHoPIOxGd0X/0qzCfvBLOkoKky2vgAAA==",
+      },
+      {
+        id: "man07004",
+        w: 3464,
+        h: 2309,
+        cap: "Trao nhau món quà cưới",
+        lqip: "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJbACdADPmC5KrHgA/uZOTk2uxMA64WKAj49PEb+GMLnfHamUwxMLJd3j+xY8Wm5N3reUfZEvzIXgQAAAAA==",
+      },
+      {
+        id: "man07009",
+        w: 3464,
+        h: 2309,
+        cap: "Khoảnh khắc đủ đầy của hai gia đình",
+        lqip: "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAsAA4BaJbACdACRW/jRgAD+7vAKeCg8xcFSR7AUlR2msG8iLmK9YmFA6ZAb9OjZROMTk/UCCDoc8wjd1Ok3qCPXx+28qyX7V/WER2ayQAAA",
+      },
+      {
         id: "man07034",
         w: 2400,
         h: 1600,
@@ -603,11 +638,25 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJbACdADFCkzvQADif28yfcVeSCzn00eBCJ/OpCZzIOfQABq5tvr8HBQ3KC+cH5PfXJ3/TC6JFJCAAAA=",
       },
       {
+        id: "man07077",
+        w: 3464,
+        h: 2309,
+        cap: "Nâng ly tri ân cha mẹ",
+        lqip: "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJbACdACp95W2UZoAAP7u5lrct8SntPpGQVqK1xXzGtxN3ip18+tvTzGzusqBW31eR/kXfuL2PKmAAAA=",
+      },
+      {
         id: "man07088",
         w: 2400,
         h: 1600,
         cap: "Đi chúc rượu từng bàn",
         lqip: "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJQBOgBcVEdcMArEwAPhZic0av1WOfLSTO72z9shhb1B7WWUyJUpgaHKK8KHeXcCze2MumFxqTVJUjhaAAA==",
+      },
+      {
+        id: "man07092",
+        w: 3464,
+        h: 2309,
+        cap: "Cạn ly bên bàn tiệc thân tình",
+        lqip: "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJYgCsAEUpLE/XhAUIADLTT01S0QjOtibBSH2xAkvMfN+yJb6M3qN08o0zgC+VC84TxTjgAA=",
       },
       {
         id: "man07163",
@@ -617,6 +666,13 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJYwCw7DPUaaH1jAA99/lnvfmqvoRcCm7WOhKSO9CuF75IPRUhKqH+5Upeyi+5plHhDTIEAgMvYWgAAA=",
       },
       {
+        id: "man07172",
+        w: 3464,
+        h: 2309,
+        cap: "Tiệc vui rộn tiếng cười",
+        lqip: "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJYwC7AEOQ2WRCAD+W/BJBs34ZFe095Bjqsu5NFz53I/yVhrVOMRhlM4VGvjSYAdQRes9zZOgAA==",
+      },
+      {
         id: "man07184",
         w: 2400,
         h: 1600,
@@ -624,11 +680,39 @@ export const JOURNEY = {
         lqip: "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJZQAAu1L9EXkJYAA/sl9RkPJtWAQnGhlzkmIZGBOCGF+cyGIDPI4c/Sb0xgX6J8JGxiuDwAAAA==",
       },
       {
+        id: "man07219",
+        w: 3464,
+        h: 2309,
+        cap: "Hội bạn thân đến chúc mừng",
+        lqip: "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJZACdAEKqIwPJGCAAPuk0rua8KbnOCalbHjdyENTHApeF2SmYb+3m6Fhm4l5GbArEii6W1Su75SfGQzgAA==",
+      },
+      {
+        id: "man07234",
+        w: 3464,
+        h: 2309,
+        cap: "Thêm một tấm nữa cho nhớ",
+        lqip: "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJYgCdADDrk1pNRgAy0ry3TK4GouEfIbX0sqQf7PLNHVPMdQ+2jxndZIjEtxveiowBRsVCVPgFd6FJkYCalQA",
+      },
+      {
+        id: "man07254",
+        w: 3464,
+        h: 2309,
+        cap: "Hội phù dâu xinh xắn",
+        lqip: "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQAAsAA4BaJagC7ACU+yu8AP7kVetPQRysN2CsFejSo1hgRQHsGZYscWqrifNqQmXUZKyDgF8MtvCZeoQM0AAA",
+      },
+      {
         id: "man07303",
         w: 2400,
         h: 1600,
         cap: "Hội chị em lém lỉnh",
         lqip: "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAsAA4BaJagC7AEZ/i1Xq4VEQAD+7Ffgnv3wl/e+6IHyu/lsayB5TDb7MTlALEsM8dUXMp/Mw5iBcN9nMUWgAAA=",
+      },
+      {
+        id: "man07309",
+        w: 3464,
+        h: 2309,
+        cap: "Bên góc hoa đỏ thắm",
+        lqip: "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsAA4BaJbACdH8AFXLzSEYQAP7sV5mrekjsO9nVMSBZJCN3DuiD2bW97dYLQ4JIm8tS7ZPsrXCD5U7+xbOtT+wAniyQqBAAAA==",
       },
       {
         id: "man07317",
