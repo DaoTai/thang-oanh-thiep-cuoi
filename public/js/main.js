@@ -143,7 +143,20 @@ const actions = {
   },
   gift: (btn) => gift.open(btn),
   gallery: () => gallery.open(),
+  // The photo book is code-split: loaded on first use (or prefetched below).
+  journey: () => import("./journey.js").then((m) => m.openJourney()),
 };
+
+/* Prefetch the photo book (module + its stylesheet) once its teaser is near. */
+const journeyTeaser = document.getElementById("countdown-after");
+if (journeyTeaser && !journeyTeaser.hidden) {
+  const io = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    io.disconnect();
+    import("./journey.js").then((m) => m.prefetchJourney());
+  }, { rootMargin: "600px 0px" });
+  io.observe(journeyTeaser);
+}
 document.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-action]");
   if (!btn) return;

@@ -30,7 +30,7 @@ export function renderMonth() {
       const ev = marks.get(`${y}-${pad(m)}-${pad(d)}`);
       if (!ev) html += `<td><span class="day">${d}</span></td>`;
       else if (ev.id === CONFIG.mainEventId)
-        html += `<td><span class="day day--main" title="${ev.title}"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg?v=3#i-heart-fill"/></svg>${d}<span class="sr-only">, ${ev.title}</span></span></td>`;
+        html += `<td><span class="day day--main" title="${ev.title}"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg?v=4#i-heart-fill"/></svg>${d}<span class="sr-only">, ${ev.title}</span></span></td>`;
       else html += `<td><span class="day day--event" title="${ev.title}">${d}<span class="sr-only">, ${ev.title}</span></span></td>`;
     }
     if (cell % 7 === 6) html += "</tr>";
@@ -44,6 +44,18 @@ export function startCountdown() {
   const root = document.getElementById("countdown");
   if (!root) return;
   const target = Date.parse(mainEvent().start);
+
+  // Once the main event is over the section turns into a thank-you note with
+  // the photo book (js/journey.js) instead of a countdown.
+  if (Date.now() > Date.parse(mainEvent().end)) {
+    const title = document.getElementById("cd-title");
+    title.textContent = title.dataset.afterTitle;
+    root.hidden = true;
+    root.closest(".countdown").classList.add("is-after");
+    document.getElementById("countdown-after").hidden = false;
+    return;
+  }
+
   const cells = Object.fromEntries([...root.querySelectorAll("[data-unit]")].map((el) => [el.dataset.unit, el]));
   let timer = 0;
 

@@ -144,7 +144,7 @@
     <link rel="modulepreload" href="js/nav.js" />
 
     <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/styles.css?v=18" />
+    <link rel="stylesheet" href="css/styles.css?v=21" />
     <script>
       document.documentElement.classList.add("js");
       // Personal link (?to=Bạn Tài): show the sealed
@@ -318,7 +318,7 @@
         <p>
           Thắng
           <svg class="ico ico--heart" aria-hidden="true" data-motion="beat">
-            <use href="assets/icons.svg?v=3#i-heart-fill" />
+            <use href="assets/icons.svg?v=4#i-heart-fill" />
           </svg>
           Oanh sắp kết hôn
         </p>
@@ -359,13 +359,13 @@
           <div class="hero-actions" data-hero="5">
             <button type="button" class="btn btn--ghost" data-action="wish">
               <svg class="ico" aria-hidden="true" data-motion="chat">
-                <use href="assets/icons.svg?v=3#i-chat-circle-text" />
+                <use href="assets/icons.svg?v=4#i-chat-circle-text" />
               </svg>
               Gửi lời chúc
             </button>
             <button type="button" class="btn btn--ghost" data-action="gift">
               <svg class="ico" aria-hidden="true" data-motion="gift">
-                <use href="assets/icons.svg?v=3#i-gift" />
+                <use href="assets/icons.svg?v=4#i-gift" />
               </svg>
               Mừng cưới
             </button>
@@ -376,7 +376,7 @@
               data-action="rsvp"
             >
               <svg class="ico" aria-hidden="true" data-motion="pop">
-                <use href="assets/icons.svg?v=3#i-calendar-check" />
+                <use href="assets/icons.svg?v=4#i-calendar-check" />
               </svg>
               Xác nhận tham dự
             </button>
@@ -714,7 +714,7 @@
         <div class="center" data-reveal>
           <button type="button" class="btn btn--outline" data-action="gallery">
             <svg class="ico" aria-hidden="true" data-motion="shuffle">
-              <use href="assets/icons.svg?v=3#i-images" />
+              <use href="assets/icons.svg?v=4#i-images" />
             </svg>
             Tất cả hình ảnh
           </button>
@@ -822,7 +822,7 @@
             </li>
             <li>
               <svg class="ico" aria-hidden="true" data-motion="beat">
-                <use href="assets/icons.svg?v=3#i-heart-fill" /></svg
+                <use href="assets/icons.svg?v=4#i-heart-fill" /></svg
               >29.11 Lễ thành hôn
             </li>
           </ul>
@@ -831,7 +831,14 @@
 
       <!-- ============================== COUNTDOWN ============================== -->
       <section class="section countdown" aria-labelledby="cd-title">
-        <h2 id="cd-title" class="script-title" data-reveal="zoom">
+        <!-- js/calendar.js swaps the title, hides the tiles and shows
+             #countdown-after once the main event has ended. -->
+        <h2
+          id="cd-title"
+          class="script-title"
+          data-reveal="zoom"
+          data-after-title="Cảm ơn vì đã đến"
+        >
           Đếm ngược tới ngày vui
         </h2>
         <div class="cd-grid" id="countdown" role="timer" aria-live="off">
@@ -871,6 +878,56 @@
         <p class="cd-done" id="countdown-done" hidden>
           Hôm nay là ngày vui của chúng mình. Cảm ơn bạn đã ở đây!
         </p>
+
+        <!-- After the wedding: thanks + the photo book (js/journey.js). -->
+        <div class="cd-after" id="countdown-after" hidden>
+          <button
+            type="button"
+            class="cd-book"
+            data-action="journey"
+            data-reveal="pop"
+            aria-label="Mở sổ hành trình"
+          >
+            <img
+              class="cd-book-photo"
+              src="assets/journey/an-hoi/man04400-640.webp"
+              width="640"
+              height="960"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+            <img
+              class="cd-book-frame"
+              src="assets/invite/bia-sach-360.webp"
+              srcset="
+                assets/invite/bia-sach-360.webp 360w,
+                assets/invite/bia-sach-720.webp 720w
+              "
+              sizes="160px"
+              width="360"
+              height="519"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </button>
+          <div class="cd-after-card glass glass--blur" data-reveal="up">
+            <p class="cd-after-kicker">28 &amp; 29 . 11 . 2026</p>
+            <p class="cd-after-text">
+              Cảm ơn mọi người đã đến chung vui, gửi lời chúc và trao những cái
+              ôm thật ấm trong ngày trọng đại của chúng mình. Từng khoảnh khắc
+              ấy đã được cất vào một cuốn sổ nhỏ, mời bạn cùng lật giở.
+            </p>
+            <p class="cd-after-sign">Thắng &amp; Oanh</p>
+            <button type="button" class="btn btn--solid" data-action="journey">
+              <svg class="ico" aria-hidden="true" data-motion="turn">
+                <use href="assets/icons.svg?v=4#i-book-open-text" />
+              </svg>
+              Xem lại hành trình
+            </button>
+          </div>
+        </div>
       </section>
 
       <!-- ============================== THIỆP ẢNH ============================== -->
@@ -983,7 +1040,7 @@
             aria-label="Thiệp trước"
           >
             <svg class="ico" aria-hidden="true" data-motion="nudge-l">
-              <use href="assets/icons.svg?v=3#i-caret-left" />
+              <use href="assets/icons.svg?v=4#i-caret-left" />
             </svg>
           </button>
           <div class="pc-dots" role="group" aria-label="Chọn thiệp">
@@ -998,7 +1055,7 @@
             aria-label="Thiệp sau"
           >
             <svg class="ico" aria-hidden="true" data-motion="nudge-r">
-              <use href="assets/icons.svg?v=3#i-caret-right" />
+              <use href="assets/icons.svg?v=4#i-caret-right" />
             </svg>
           </button>
         </div>
@@ -1233,17 +1290,17 @@
             <span class="couple-heart__ring"></span>
             <span class="couple-heart__ring" style="--i: 1"></span>
             <svg class="ico couple-heart__float" style="--i: 0; --x: -16px">
-              <use href="assets/icons.svg?v=3#i-heart-fill" />
+              <use href="assets/icons.svg?v=4#i-heart-fill" />
             </svg>
             <svg class="ico couple-heart__float" style="--i: 1; --x: 14px">
-              <use href="assets/icons.svg?v=3#i-heart-fill" />
+              <use href="assets/icons.svg?v=4#i-heart-fill" />
             </svg>
             <svg class="ico couple-heart__float" style="--i: 2; --x: -4px">
-              <use href="assets/icons.svg?v=3#i-heart-fill" />
+              <use href="assets/icons.svg?v=4#i-heart-fill" />
             </svg>
             <span class="couple-heart__core"
               ><svg class="ico">
-                <use href="assets/icons.svg?v=3#i-heart-fill" /></svg
+                <use href="assets/icons.svg?v=4#i-heart-fill" /></svg
             ></span>
           </div>
 
@@ -1309,7 +1366,7 @@
                 <span>Thứ Bảy, tháng 11 năm 2026</span>
                 <span class="event-time"
                   ><svg class="ico" aria-hidden="true" data-motion="tick">
-                    <use href="assets/icons.svg?v=3#i-clock" /></svg
+                    <use href="assets/icons.svg?v=4#i-clock" /></svg
                   >09:00</span
                 >
                 <span class="event-lunar"
@@ -1319,7 +1376,7 @@
             </div>
             <p class="event-where">
               <svg class="ico" aria-hidden="true" data-motion="pin">
-                <use href="assets/icons.svg?v=3#i-map-pin" />
+                <use href="assets/icons.svg?v=4#i-map-pin" />
               </svg>
               <span
                 ><strong>Tư gia nhà gái</strong><br />Đông Yên, Yên Mạc, Ninh
@@ -1335,7 +1392,7 @@
                 data-event="an-hoi"
               >
                 <svg class="ico" aria-hidden="true" data-motion="pop">
-                  <use href="assets/icons.svg?v=3#i-calendar-plus" /></svg
+                  <use href="assets/icons.svg?v=4#i-calendar-plus" /></svg
                 >Thêm vào lịch
               </button>
               <a
@@ -1345,7 +1402,7 @@
                 href="https://maps.app.goo.gl/oUdPtFJKotgwaovu6"
               >
                 <svg class="ico" aria-hidden="true" data-motion="pin">
-                  <use href="assets/icons.svg?v=3#i-map-pin" /></svg
+                  <use href="assets/icons.svg?v=4#i-map-pin" /></svg
                 >Xem bản đồ
               </a>
             </div>
@@ -1359,7 +1416,7 @@
                 <span>Chủ Nhật, tháng 11 năm 2026</span>
                 <span class="event-time"
                   ><svg class="ico" aria-hidden="true" data-motion="tick">
-                    <use href="assets/icons.svg?v=3#i-clock" /></svg
+                    <use href="assets/icons.svg?v=4#i-clock" /></svg
                   >10:00</span
                 >
                 <span class="event-lunar"
@@ -1369,7 +1426,7 @@
             </div>
             <p class="event-where">
               <svg class="ico" aria-hidden="true" data-motion="pin">
-                <use href="assets/icons.svg?v=3#i-map-pin" />
+                <use href="assets/icons.svg?v=4#i-map-pin" />
               </svg>
               <span
                 ><strong>Lễ Vu Quy, nhà gái</strong> (06:00)<br />Đông Yên, Yên
@@ -1386,7 +1443,7 @@
                 data-event="le-cuoi"
               >
                 <svg class="ico" aria-hidden="true" data-motion="pop">
-                  <use href="assets/icons.svg?v=3#i-calendar-plus" /></svg
+                  <use href="assets/icons.svg?v=4#i-calendar-plus" /></svg
                 >Thêm vào lịch
               </button>
               <a
@@ -1396,7 +1453,7 @@
                 href="https://maps.app.goo.gl/QLMXB7us2k4iRu599"
               >
                 <svg class="ico" aria-hidden="true" data-motion="pin">
-                  <use href="assets/icons.svg?v=3#i-map-pin" /></svg
+                  <use href="assets/icons.svg?v=4#i-map-pin" /></svg
                 >Xem bản đồ
               </a>
               <a
@@ -1406,7 +1463,7 @@
                 href="https://maps.app.goo.gl/22DvZizbJZvRM3Nu7"
               >
                 <svg class="ico" aria-hidden="true" data-motion="pin">
-                  <use href="assets/icons.svg?v=3#i-house-line" /></svg
+                  <use href="assets/icons.svg?v=4#i-house-line" /></svg
                 >Tư gia nhà trai
               </a>
             </div>
@@ -1433,7 +1490,7 @@
             </p>
             <p class="family-home">
               <svg class="ico" aria-hidden="true" data-motion="pin">
-                <use href="assets/icons.svg?v=3#i-map-pin" /></svg
+                <use href="assets/icons.svg?v=4#i-map-pin" /></svg
               >Kiến Hưng, Hà Nội
             </p>
           </div>
@@ -1454,7 +1511,7 @@
             </p>
             <p class="family-home">
               <svg class="ico" aria-hidden="true" data-motion="pin">
-                <use href="assets/icons.svg?v=3#i-map-pin" /></svg
+                <use href="assets/icons.svg?v=4#i-map-pin" /></svg
               >Yên Mạc, Ninh Bình
             </p>
           </div>
@@ -1487,7 +1544,7 @@
           </button>
           <p class="env-hint" aria-hidden="true">
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-envelope-simple-open" /></svg
+              <use href="assets/icons.svg?v=4#i-envelope-simple-open" /></svg
             >Chạm để mở phong bì
           </p>
         </div>
@@ -1658,7 +1715,7 @@
           </div>
           <button type="submit" class="btn btn--solid btn--block">
             <svg class="ico" aria-hidden="true" data-motion="fly">
-              <use href="assets/icons.svg?v=3#i-paper-plane-tilt" />
+              <use href="assets/icons.svg?v=4#i-paper-plane-tilt" />
             </svg>
             <span>Gửi lời chúc</span>
           </button>
@@ -1736,7 +1793,7 @@
                 aria-hidden="true"
                 data-motion="beat"
               >
-                <use href="assets/icons.svg?v=3#i-heart-fill" /></svg
+                <use href="assets/icons.svg?v=4#i-heart-fill" /></svg
             ></span>
           </a>
         </p>
@@ -1752,10 +1809,10 @@
       aria-label="Bật nhạc nền"
     >
       <svg class="ico ico-on" aria-hidden="true" data-motion="sound">
-        <use href="assets/icons.svg?v=3#i-speaker-high" />
+        <use href="assets/icons.svg?v=4#i-speaker-high" />
       </svg>
       <svg class="ico ico-off" aria-hidden="true" data-motion="wiggle">
-        <use href="assets/icons.svg?v=3#i-speaker-slash" />
+        <use href="assets/icons.svg?v=4#i-speaker-slash" />
       </svg>
     </button>
     <audio id="bg-music" src="assets/sound.mp3" preload="none" loop></audio>
@@ -1770,7 +1827,7 @@
         aria-label="Mở tiện ích"
       >
         <svg class="ico" aria-hidden="true" data-motion="turn">
-          <use href="assets/icons.svg?v=3#i-plus" />
+          <use href="assets/icons.svg?v=4#i-plus" />
         </svg>
       </button>
       <ul class="dock-items" id="dock-items" role="list">
@@ -1782,7 +1839,7 @@
             aria-label="Gửi lời chúc"
           >
             <svg class="ico" aria-hidden="true" data-motion="chat">
-              <use href="assets/icons.svg?v=3#i-chat-circle-text" /></svg
+              <use href="assets/icons.svg?v=4#i-chat-circle-text" /></svg
             ><span class="tip" aria-hidden="true">Gửi lời chúc</span>
           </button>
         </li>
@@ -1794,7 +1851,7 @@
             aria-label="Xác nhận tham dự"
           >
             <svg class="ico" aria-hidden="true" data-motion="pop">
-              <use href="assets/icons.svg?v=3#i-calendar-check" /></svg
+              <use href="assets/icons.svg?v=4#i-calendar-check" /></svg
             ><span class="tip" aria-hidden="true">Xác nhận tham dự</span>
           </button>
         </li>
@@ -1806,7 +1863,7 @@
             aria-label="Mừng cưới"
           >
             <svg class="ico" aria-hidden="true" data-motion="gift">
-              <use href="assets/icons.svg?v=3#i-gift" /></svg
+              <use href="assets/icons.svg?v=4#i-gift" /></svg
             ><span class="tip" aria-hidden="true">Mừng cưới</span>
           </button>
         </li>
@@ -1818,7 +1875,7 @@
       <div class="modal-body">
         <button type="button" class="modal-close" data-close aria-label="Đóng">
           <svg class="ico" aria-hidden="true">
-            <use href="assets/icons.svg?v=3#i-x" />
+            <use href="assets/icons.svg?v=4#i-x" />
           </svg>
         </button>
         <h2 id="rsvp-title" class="modal-title">Xác nhận tham dự</h2>
@@ -1854,13 +1911,13 @@
             href="#"
           >
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-google-logo" />
+              <use href="assets/icons.svg?v=4#i-google-logo" />
             </svg>
             <span>Google Calendar<small>Android, Gmail</small></span>
           </a>
           <a class="cal-link" id="cal-apple" href="assets/calendar/le-cuoi.ics">
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-apple-logo" />
+              <use href="assets/icons.svg?v=4#i-apple-logo" />
             </svg>
             <span>Lịch Apple<small>iPhone, iPad, Mac</small></span>
           </a>
@@ -1872,7 +1929,7 @@
             href="#"
           >
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-microsoft-outlook-logo" />
+              <use href="assets/icons.svg?v=4#i-microsoft-outlook-logo" />
             </svg>
             <span>Outlook<small>Outlook.com, Microsoft 365</small></span>
           </a>
@@ -1883,7 +1940,7 @@
             download="thang-oanh-dam-cuoi.ics"
           >
             <svg class="ico" aria-hidden="true" data-motion="drop">
-              <use href="assets/icons.svg?v=3#i-download-simple" />
+              <use href="assets/icons.svg?v=4#i-download-simple" />
             </svg>
             <span
               >Tải file .ics cả 2 sự kiện<small>Ứng dụng lịch khác</small></span
@@ -1901,7 +1958,7 @@
       <div class="modal-body">
         <button type="button" class="modal-close" data-close aria-label="Đóng">
           <svg class="ico" aria-hidden="true">
-            <use href="assets/icons.svg?v=3#i-x" />
+            <use href="assets/icons.svg?v=4#i-x" />
           </svg>
         </button>
         <p class="gift-kicker">Phong bì mừng cưới</p>
@@ -1931,7 +1988,7 @@
             aria-label="Đóng album"
           >
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-x-light" />
+              <use href="assets/icons.svg?v=4#i-x-light" />
             </svg>
           </button>
         </header>
@@ -2081,6 +2138,43 @@
       </div>
     </dialog>
 
+    <!-- Photo book "Xem lại hành trình": js/journey.js builds the pages and
+         loads css/journey.css on first open. -->
+    <dialog
+      class="journey modal--full"
+      id="journey-dialog"
+      aria-label="Sổ hành trình Thắng và Oanh"
+    >
+      <header class="jb-top">
+        <p class="jb-top-title">Hành trình <i>của</i> chúng mình</p>
+        <button
+          type="button"
+          class="jb-close"
+          data-close
+          aria-label="Đóng sổ hành trình"
+        >
+          <svg class="ico" aria-hidden="true">
+            <use href="assets/icons.svg?v=4#i-x-light" />
+          </svg>
+        </button>
+      </header>
+      <div class="jb-stage" id="jb-stage"></div>
+      <nav class="jb-bar" aria-label="Lật trang">
+        <button type="button" class="jb-nav" id="jb-prev" aria-label="Trang trước">
+          <svg class="ico" aria-hidden="true">
+            <use href="assets/icons.svg?v=4#i-arrow-left-light" />
+          </svg>
+        </button>
+        <div class="jb-chapters" id="jb-chapters"></div>
+        <p class="jb-count" id="jb-count" aria-live="polite"></p>
+        <button type="button" class="jb-nav" id="jb-next" aria-label="Trang sau">
+          <svg class="ico" aria-hidden="true">
+            <use href="assets/icons.svg?v=4#i-arrow-right-light" />
+          </svg>
+        </button>
+      </nav>
+    </dialog>
+
     <dialog class="lightbox" id="lightbox" aria-label="Xem ảnh">
       <div class="lb-ambient" id="lb-ambient" aria-hidden="true"></div>
       <header class="lb-top">
@@ -2098,10 +2192,10 @@
             aria-pressed="false"
           >
             <svg class="ico ico-play" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-play-light" />
+              <use href="assets/icons.svg?v=4#i-play-light" />
             </svg>
             <svg class="ico ico-pause" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-pause-light" />
+              <use href="assets/icons.svg?v=4#i-pause-light" />
             </svg>
           </button>
           <button
@@ -2112,15 +2206,15 @@
             hidden
           >
             <svg class="ico ico-fs-in" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-corners-out-light" />
+              <use href="assets/icons.svg?v=4#i-corners-out-light" />
             </svg>
             <svg class="ico ico-fs-out" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-corners-in-light" />
+              <use href="assets/icons.svg?v=4#i-corners-in-light" />
             </svg>
           </button>
           <button type="button" class="lb-tool" data-close aria-label="Đóng">
             <svg class="ico" aria-hidden="true">
-              <use href="assets/icons.svg?v=3#i-x-light" />
+              <use href="assets/icons.svg?v=4#i-x-light" />
             </svg>
           </button>
         </div>
@@ -2136,7 +2230,7 @@
         aria-label="Ảnh trước"
       >
         <svg class="ico" aria-hidden="true">
-          <use href="assets/icons.svg?v=3#i-arrow-left-light" />
+          <use href="assets/icons.svg?v=4#i-arrow-left-light" />
         </svg>
       </button>
       <button
@@ -2146,7 +2240,7 @@
         aria-label="Ảnh tiếp theo"
       >
         <svg class="ico" aria-hidden="true">
-          <use href="assets/icons.svg?v=3#i-arrow-right-light" />
+          <use href="assets/icons.svg?v=4#i-arrow-right-light" />
         </svg>
       </button>
       <nav class="lb-thumbs" id="lb-thumbs" aria-label="Chọn ảnh"></nav>
